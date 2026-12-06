@@ -7,7 +7,7 @@ $$r(\theta)=3.8+\sin(7\theta)+0.35\,\sin(14\theta)$$
 - Colab：https://colab.research.google.com/github/arvin611ch/taica-lab11-redo-week1/blob/main/lab11_redo_week1_night_sakura.ipynb
 - 繳交文字：[submission.md](submission.md)
 
-![夜櫻](screenshots/shot_main_figure.png)
+![夜櫻](screenshots/colab_main_figure.png)
 
 ## 檔案
 
@@ -16,7 +16,7 @@ $$r(\theta)=3.8+\sin(7\theta)+0.35\,\sin(14\theta)$$
 | `lab11_redo_week1_night_sakura.ipynb` | 作業本體，已含執行結果 |
 | `submission.md` | 貼到課程平台的繳交文字 |
 | `SPEC.md` | Lab 11 與第一週的作業說明原文、老師固定四行的出處 |
-| `screenshots/` | 截圖：`shot_main_figure.png`、`shot_param_figure.png`、`shot_top.png`、`full_page.png` |
+| `screenshots/` | `colab_*.png` 是公開 Colab 連結未登入時的實際畫面（繳交用）；`shot_*.png`、`full_page.png` 是本機轉成網頁後的截圖 |
 | `build_notebook.py` | 產生 notebook 的腳本 |
 
 ## 重新產生
